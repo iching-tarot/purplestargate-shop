@@ -1,1 +1,12 @@
-app/globals.css
+:root {
+  --bg-cream: #FDF8E7;
+  --ink-brown: #3D3126;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FDF8E7;
+  color: #3D3126;
+}
